@@ -1,4 +1,6 @@
-import 'package:demo_bloc/src/home/view/home_page.dart';
+import 'package:demo_bloc/src/dashboard_page.dart';
+import 'package:demo_bloc/src/demo_cubit/mutiple_state/view/home_view_multiple.dart';
+import 'package:demo_bloc/src/demo_cubit/unifield_state/view/home_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -25,7 +27,7 @@ class MyApp extends StatelessWidget {
         // is not restarted.
         primarySwatch: Colors.blue,
       ),
-      home: const HomePage(),
+      home: const DashboardPage(),
     );
   }
 }

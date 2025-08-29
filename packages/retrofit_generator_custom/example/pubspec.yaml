@@ -1,0 +1,25 @@
+name: retrofit_example
+description: Retrofit generator
+version: 0.0.1
+
+environment:
+  sdk: '>=2.14.0 <3.0.0'
+
+dependencies:
+  retrofit_custom:
+    path: ../../retrofit_custom
+  json_annotation:
+  logger: ^1.0.0
+  dio: ^4.0.0
+
+dev_dependencies:
+  test: ^1.17.10
+  retrofit_generator_custom:
+  build_runner: ^2.0.1
+  json_serializable: ^6.1.1
+  mock_web_server: ^5.0.0-nullsafety.1
+
+dependency_overrides:
+  retrofit_generator_custom:
+    path: ../
+  source_gen: ^1.0.0

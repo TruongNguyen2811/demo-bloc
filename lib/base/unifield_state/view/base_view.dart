@@ -1,5 +1,5 @@
-import 'package:demo_bloc/base/cubit/base_cubit.dart';
-import 'package:demo_bloc/base/state/base_state.dart';
+import 'package:demo_bloc/base/unifield_state/cubit/base_cubit.dart';
+import 'package:demo_bloc/base/unifield_state/state/base_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

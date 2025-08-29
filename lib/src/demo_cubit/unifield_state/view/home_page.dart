@@ -1,6 +1,6 @@
-import 'package:demo_bloc/base/view/base_view.dart';
-import 'package:demo_bloc/src/home/cubit/home_cubit.dart';
-import 'package:demo_bloc/src/home/state/home_state.dart';
+import 'package:demo_bloc/base/unifield_state/view/base_view.dart';
+import 'package:demo_bloc/src/demo_cubit/unifield_state/cubit/home_cubit.dart';
+import 'package:demo_bloc/src/demo_cubit/unifield_state/state/home_state.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends BaseViewStateful<HomeCubit, HomeState> {

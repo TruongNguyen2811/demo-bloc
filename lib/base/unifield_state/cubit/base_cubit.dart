@@ -1,4 +1,4 @@
-import 'package:demo_bloc/base/state/base_state.dart';
+import 'package:demo_bloc/base/unifield_state/state/base_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 abstract class BaseCubit<T extends BaseState> extends Cubit<T> {
